@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>성분 · 제품정보 · INGREDIENTS &amp; INFO — 온고롱 제주마유크림</title>
+<meta name="description" content="온고롱 제주마유크림 공식 안내 페이지 — 제주산 마유를 담은 온고롱 마유크림의 제품 특징, 사용법, 성분 정보, 제품 카탈로그를 확인하세요.">
+<meta property="og:title" content="성분 · 제품정보 · INGREDIENTS &amp; INFO — 온고롱 제주마유크림">
+<meta property="og:description" content="제주산 마유를 담은 온고롱 마유크림 — 제품 특징, 사용법, 성분 정보, 제품 카탈로그">
+<meta property="og:image" content="images/cream-jar.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/cream-jar.jpg">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f1f0ed;color:#2f3230;
+  font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,-apple-system,sans-serif;
+  line-height:1.75;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e6e4de}
+.site-header .bar{display:flex;align-items:center;gap:24px;height:58px;max-width:1180px;margin:0 auto;padding:0 20px}
+.brand{font-size:15px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;color:#3d4038}
+.nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{position:relative;display:block;padding:18px 10px 16px;font-size:12.5px;color:#4a4d45;white-space:nowrap;letter-spacing:-.01em}
+.nav a:hover{color:#1f2a19}
+.nav a.active{color:#1f2a19;font-weight:600}
+.nav a.active::after{content:"";position:absolute;left:8px;right:8px;bottom:0;height:4px;background:#f6cf3c;border-radius:4px 4px 0 0}
+
+/* hero */
+.hero{position:relative;height:330px;background:#33402a url('images/banner.jpg') center/cover no-repeat;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,30,16,.30),rgba(20,30,16,.42))}
+.hero .inner{position:relative;padding:0 20px}
+.hero .en{font-size:12px;letter-spacing:.22em;text-transform:uppercase;opacity:.9;margin:0 0 10px}
+.hero h1{margin:0;font-size:30px;font-weight:700;letter-spacing:-.01em;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.hero .sub{margin:10px 0 0;font-size:14px;letter-spacing:.06em;opacity:.92}
+.hero-accent{height:6px;background:linear-gradient(90deg,#f7d33f 0%,#d8d94f 45%,#8fbf5f 100%)}
+
+/* main */
+main{padding:36px 0 64px}
+.card{background:#fff;border-radius:24px;padding:34px 30px;box-shadow:0 1px 2px rgba(30,30,20,.04);margin:0 0 24px}
+.card.tight{padding:26px 24px}
+h2.sec{margin:0 0 6px;font-size:22px;letter-spacing:-.02em;color:#262a24}
+p.sec-en{margin:0 0 22px;font-size:12.5px;color:#8b8f86;letter-spacing:.04em}
+p{margin:0 0 14px}
+.lede{font-size:15px;color:#4b4f47}
+.muted{color:#82867d;font-size:13px}
+hr.soft{border:0;border-top:1px solid #ecebe6;margin:22px 0}
+
+/* home */
+.products{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 24px}
+.products figure{margin:0;background:#fff;border-radius:24px;overflow:hidden}
+.products img{width:100%;height:420px;object-fit:cover;background:#f6f5f0}
+.products figcaption{padding:14px 18px 18px;font-size:13px;color:#5c6057}
+.products figcaption b{display:block;font-size:15px;color:#2b2f27;margin-bottom:2px}
+.intro{text-align:center;padding:44px 28px}
+.intro h2{margin:0 0 8px;font-size:26px;letter-spacing:-.02em}
+.intro .en{color:#7d8279;font-size:14px;margin:0 0 18px}
+.intro p{color:#5a5e55;font-size:14.5px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cards a{display:flex;align-items:center;gap:10px;background:#fff;border-radius:18px;padding:18px 20px;
+  border:1px solid #eae8e2;transition:.18s ease}
+.cards a:hover{border-color:#c9c7bd;transform:translateY(-2px);box-shadow:0 6px 18px rgba(40,40,25,.06)}
+.cards .txt{flex:1;min-width:0}
+.cards b{display:block;float:none;font-size:15px;color:#2b2f27;letter-spacing:-.01em}
+.cards span{display:block;font-size:11.5px;color:#979b92;letter-spacing:.06em;margin-top:2px}
+.cards em{font-style:normal;font-size:19px;line-height:1}
+.cards a.naver b{color:#03c75a}
+
+/* generic content */
+.photo{width:100%;border-radius:20px;object-fit:cover;margin:0 0 24px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{position:relative;padding:0 0 22px 46px;margin:0}
+.steps li:last-child{padding-bottom:0}
+.steps .num{position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;background:#eef1e2;
+  color:#4f6440;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.steps p{margin:0;font-size:14.5px;color:#41453d}
+.steps .en{color:#8d9188;font-size:13px;margin-top:2px}
+.quote{border-left:3px solid #e7c447;padding:2px 0 2px 16px;margin:0 0 20px}
+.quote strong{display:block;font-size:17px;letter-spacing:-.02em;color:#23271f}
+.quote .en{display:block;color:#8d9188;font-size:13px;font-style:italic;margin-top:4px}
+
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.feature{background:#f8f8f4;border-radius:16px;padding:20px 20px 16px}
+.feature .tag{display:inline-block;font-size:11px;letter-spacing:.12em;color:#7d8a68;margin-bottom:8px}
+.feature h3{margin:0 0 8px;font-size:16px;letter-spacing:-.01em;color:#2b2f27}
+.feature p{font-size:13.5px;color:#5c6057;margin:0}
+.feature .en{font-size:12px;color:#9a9e95;margin-top:8px}
+
+.vlist{display:grid;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.vlist a{display:block;background:#fff;border:1px solid #e9e7e1;border-radius:12px;padding:11px 14px;
+  font-size:12.5px;color:#5f6459;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vlist a:hover{border-color:#c9c7bd}
+
+.spec{width:100%;border-collapse:collapse;margin:6px 0 0;font-size:13.5px}
+.spec th,.spec td{border:1px solid #e8e6e0;padding:12px 14px;text-align:left;vertical-align:top}
+.spec th{background:#f5f5ef;color:#3c4137;font-weight:600}
+.spec td b{color:#2b2f27}
+
+.info-list{list-style:none;padding:0;margin:0 0 18px}
+.info-list li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid #f0efe9;font-size:14px}
+.info-list li:last-child{border-bottom:0}
+.info-list .k{flex:0 0 108px;color:#8b8f86;font-size:13px}
+.info-list .v{flex:1;color:#3f443b}
+
+.ingredients{background:#f8f8f4;border-radius:16px;padding:20px 22px;font-size:13.5px;color:#4a4f45;line-height:2}
+.ingredients strong{color:#2e6b3a}
+.caution{margin:0;padding-left:18px;font-size:13.5px;color:#555a4f}
+.caution li{margin-bottom:6px}
+
+.precaption{font-size:12px;color:#9a9e95;margin-top:10px}
+
+.embed{border-radius:16px;overflow:hidden;border:1px solid #e6e4de;background:#fff}
+.embed iframe{display:block;width:100%;border:0}
+.form-frame{height:1150px}
+.video-frame{aspect-ratio:16/9;height:auto}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#03c75a;color:#fff;font-weight:700;
+  font-size:14px;padding:12px 20px;border-radius:12px}
+.btn.ghost{background:#f4f4ee;color:#3f443b;font-weight:600;border:1px solid #e5e3dc}
+.btn:hover{filter:brightness(.97)}
+
+.product{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:start}
+.product .ph{background:#f7f6f1;border-radius:16px;overflow:hidden}
+.product .ph img{width:100%;height:300px;object-fit:cover}
+.product .badges{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.product .badge{font-size:11px;letter-spacing:.1em;color:#6d7a58;background:#eef2e4;border-radius:99px;padding:4px 10px}
+.product h3{margin:0 0 4px;font-size:19px;letter-spacing:-.02em}
+.product .en{color:#8d9188;font-size:12.5px;margin:0 0 12px;letter-spacing:.04em}
+.product ul{margin:0 0 16px;padding-left:18px;font-size:13.5px;color:#4d5248}
+.product ul li{margin-bottom:4px}
+
+footer{background:#23271f;color:#b9bdb1;font-size:12.5px;padding:28px 0 34px}
+footer .fwrap{max-width:1100px;margin:0 auto;padding:0 20px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+footer b{color:#fff;font-size:13px}
+footer a{color:#dfe3d6}
+
+@media (max-width:900px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .products img{height:340px}
+  .product{grid-template-columns:1fr}
+  .product .ph img{height:320px}
+}
+@media (max-width:680px){
+  .site-header .bar{height:52px;gap:12px;padding:0 14px}
+  .brand{font-size:13.5px}
+  .nav a{padding:15px 8px 13px;font-size:11.5px}
+  .hero{height:250px}
+  .hero h1{font-size:23px}
+  .hero .en{font-size:10.5px;letter-spacing:.18em}
+  .hero .sub{font-size:12.5px}
+  main{padding:22px 0 44px}
+  .card{border-radius:20px;padding:24px 20px}
+  .intro{padding:32px 20px}
+  .intro h2{font-size:21px}
+  .products{grid-template-columns:1fr;gap:12px}
+  .products img{height:300px}
+  .cards{grid-template-columns:1fr;gap:10px}
+  .feature-grid{grid-template-columns:1fr}
+  .form-frame{height:1250px}
+  .steps li{padding-left:40px}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html">온고롱 제주마유크림</a>
+    <nav class="nav"><a href="index.html">홈 · HOME</a><a href="how-to-use.html">사용법 · HOW TO USE</a><a href="about-mayu.html">마유 &amp; 제품 특징 · ABOUT MAYU</a><a href="survey.html">사용 만족도 조사 · USER SURVEY</a><a href="catalog.html">제품 카탈로그 · PRODUCT CATALOG</a><a href="store.html">네이버 스마트스토어 링크 · Naver Plus Store link</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="inner">
+    <p class="en">INGREDIENTS &amp; INFO</p>
+    <h1>성분 · 제품정보</h1>
+    
+  </div>
+</section>
+<div class="hero-accent"></div>
+
+<main>
+  <div class="wrap">
+
+    <div class="card">
+      <p class="sec-en">미백 · 주름개선 이중 기능성 화장품</p>
+      <h2 class="sec">온고롱 제주마유크림</h2>
+      <p class="sec-en" style="margin-bottom:22px">ONGORONG JEJU MAYU CREAM</p>
+
+      <ul class="info-list">
+        <li><span class="k">용량 / Volume</span><span class="v">50 mL</span></li>
+        <li><span class="k">주요 원료</span><span class="v"><b>제주산 마유 (호오스팻 30,000~50,000ppm)</b><br><span class="muted">Jeju Horse Oil (Horse Fat 50,000ppm)</span></span></li>
+        <li><span class="k">제품 특징</span><span class="v">제주산 마유를 활용한 크림 타입의 피부 보습 케어 제품입니다. 부드러운 발림성과 촉촉한 피부감을 고려하여 개발되었습니다.<br><span class="muted">A cream-type skin moisturizing care product made with Jeju horse oil. Developed with a smooth application and moisturizing feel in mind.</span></span></li>
+      </ul>
+
+      <h3 style="margin:24px 0 6px;font-size:16px;letter-spacing:-.01em">🌿 전성분 / INGREDIENTS</h3>
+      <p class="muted" style="margin:0 0 10px">주요 핵심 성분 — 호오스팻 (30,000~50,000ppm), 나이아신아마이드 (미백), 아데노신 (주름개선)</p>
+      <div class="ingredients">
+        정제수, 부틸렌글라이콜, 글리세린, <strong>호오스팻(30,000~50,000ppm)</strong>, <strong>나이아신아마이드</strong>,
+        시어버터, 세테아릴올리베이트, 1,2-헥산다이올, 솔비탄올리베이트, 세테아릴알코올, 판테놀, 세틸에틸헥사노에이트,
+        메도우폼씨오일, 비즈왁스, 알지닌, 카보머, 다이메티콘, 알란토인, 토코페릴아세테이트, 세라마이드엔피, 잔탄검,
+        <strong>아데노신</strong>, 베타-글루칸, 향료, 소듐하이알루로네이트
+      </div>
+
+      <h3 style="margin:26px 0 10px;font-size:16px;letter-spacing:-.01em">⚠️ 사용 시 주의사항 / PRECAUTIONS FOR USE</h3>
+      <ul class="caution">
+        <li>제품의 포장에 표시된 사용상의 주의사항을 확인한 후 사용해 주세요.</li>
+        <li>화장품 사용 시 또는 사용 후 직사광선에 의하여 사용부위가 붉은 반점, 부어오름 또는 가려움증 등의 이상 증상이나 부작용이 있는 경우 전문의 등과 상담해 주세요.</li>
+        <li>상처가 있는 부위 등에는 사용을 자제해 주세요.</li>
+        <li>어린이의 손이 닿지 않는 곳에 보관해 주세요.</li>
+        <li>직사광선을 피해 보관해 주세요.</li>
+      </ul>
+      <p class="muted" style="margin:14px 0 0">Please check the precautions for use indicated on the product packaging before use. If any abnormalities occur during use, stop using the product and consult a professional. Keep out of reach of children and store away from direct sunlight.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="fwrap">
+    <div><b>온고롱 제주마유크림</b> · ONGORONG JEJU MAYU CREAM</div>
+    <div>제주산 마유를 담은 프리미엄 보습 케어 · <a href="store.html">네이버 스마트스토어</a></div>
+  </div>
+</footer>
+</body>
+</html>

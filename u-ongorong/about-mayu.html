@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>마유 &amp; 제품 특징 · ABOUT MAYU — 온고롱 제주마유크림</title>
+<meta name="description" content="온고롱 제주마유크림 공식 안내 페이지 — 제주산 마유를 담은 온고롱 마유크림의 제품 특징, 사용법, 성분 정보, 제품 카탈로그를 확인하세요.">
+<meta property="og:title" content="마유 &amp; 제품 특징 · ABOUT MAYU — 온고롱 제주마유크림">
+<meta property="og:description" content="제주산 마유를 담은 온고롱 마유크림 — 제품 특징, 사용법, 성분 정보, 제품 카탈로그">
+<meta property="og:image" content="images/cream-jar.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/cream-jar.jpg">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f1f0ed;color:#2f3230;
+  font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,-apple-system,sans-serif;
+  line-height:1.75;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e6e4de}
+.site-header .bar{display:flex;align-items:center;gap:24px;height:58px;max-width:1180px;margin:0 auto;padding:0 20px}
+.brand{font-size:15px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;color:#3d4038}
+.nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{position:relative;display:block;padding:18px 10px 16px;font-size:12.5px;color:#4a4d45;white-space:nowrap;letter-spacing:-.01em}
+.nav a:hover{color:#1f2a19}
+.nav a.active{color:#1f2a19;font-weight:600}
+.nav a.active::after{content:"";position:absolute;left:8px;right:8px;bottom:0;height:4px;background:#f6cf3c;border-radius:4px 4px 0 0}
+
+/* hero */
+.hero{position:relative;height:330px;background:#33402a url('images/banner.jpg') center/cover no-repeat;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,30,16,.30),rgba(20,30,16,.42))}
+.hero .inner{position:relative;padding:0 20px}
+.hero .en{font-size:12px;letter-spacing:.22em;text-transform:uppercase;opacity:.9;margin:0 0 10px}
+.hero h1{margin:0;font-size:30px;font-weight:700;letter-spacing:-.01em;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.hero .sub{margin:10px 0 0;font-size:14px;letter-spacing:.06em;opacity:.92}
+.hero-accent{height:6px;background:linear-gradient(90deg,#f7d33f 0%,#d8d94f 45%,#8fbf5f 100%)}
+
+/* main */
+main{padding:36px 0 64px}
+.card{background:#fff;border-radius:24px;padding:34px 30px;box-shadow:0 1px 2px rgba(30,30,20,.04);margin:0 0 24px}
+.card.tight{padding:26px 24px}
+h2.sec{margin:0 0 6px;font-size:22px;letter-spacing:-.02em;color:#262a24}
+p.sec-en{margin:0 0 22px;font-size:12.5px;color:#8b8f86;letter-spacing:.04em}
+p{margin:0 0 14px}
+.lede{font-size:15px;color:#4b4f47}
+.muted{color:#82867d;font-size:13px}
+hr.soft{border:0;border-top:1px solid #ecebe6;margin:22px 0}
+
+/* home */
+.products{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 24px}
+.products figure{margin:0;background:#fff;border-radius:24px;overflow:hidden}
+.products img{width:100%;height:420px;object-fit:cover;background:#f6f5f0}
+.products figcaption{padding:14px 18px 18px;font-size:13px;color:#5c6057}
+.products figcaption b{display:block;font-size:15px;color:#2b2f27;margin-bottom:2px}
+.intro{text-align:center;padding:44px 28px}
+.intro h2{margin:0 0 8px;font-size:26px;letter-spacing:-.02em}
+.intro .en{color:#7d8279;font-size:14px;margin:0 0 18px}
+.intro p{color:#5a5e55;font-size:14.5px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cards a{display:flex;align-items:center;gap:10px;background:#fff;border-radius:18px;padding:18px 20px;
+  border:1px solid #eae8e2;transition:.18s ease}
+.cards a:hover{border-color:#c9c7bd;transform:translateY(-2px);box-shadow:0 6px 18px rgba(40,40,25,.06)}
+.cards .txt{flex:1;min-width:0}
+.cards b{display:block;float:none;font-size:15px;color:#2b2f27;letter-spacing:-.01em}
+.cards span{display:block;font-size:11.5px;color:#979b92;letter-spacing:.06em;margin-top:2px}
+.cards em{font-style:normal;font-size:19px;line-height:1}
+.cards a.naver b{color:#03c75a}
+
+/* generic content */
+.photo{width:100%;border-radius:20px;object-fit:cover;margin:0 0 24px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{position:relative;padding:0 0 22px 46px;margin:0}
+.steps li:last-child{padding-bottom:0}
+.steps .num{position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;background:#eef1e2;
+  color:#4f6440;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.steps p{margin:0;font-size:14.5px;color:#41453d}
+.steps .en{color:#8d9188;font-size:13px;margin-top:2px}
+.quote{border-left:3px solid #e7c447;padding:2px 0 2px 16px;margin:0 0 20px}
+.quote strong{display:block;font-size:17px;letter-spacing:-.02em;color:#23271f}
+.quote .en{display:block;color:#8d9188;font-size:13px;font-style:italic;margin-top:4px}
+
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.feature{background:#f8f8f4;border-radius:16px;padding:20px 20px 16px}
+.feature .tag{display:inline-block;font-size:11px;letter-spacing:.12em;color:#7d8a68;margin-bottom:8px}
+.feature h3{margin:0 0 8px;font-size:16px;letter-spacing:-.01em;color:#2b2f27}
+.feature p{font-size:13.5px;color:#5c6057;margin:0}
+.feature .en{font-size:12px;color:#9a9e95;margin-top:8px}
+
+.vlist{display:grid;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.vlist a{display:block;background:#fff;border:1px solid #e9e7e1;border-radius:12px;padding:11px 14px;
+  font-size:12.5px;color:#5f6459;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vlist a:hover{border-color:#c9c7bd}
+
+.spec{width:100%;border-collapse:collapse;margin:6px 0 0;font-size:13.5px}
+.spec th,.spec td{border:1px solid #e8e6e0;padding:12px 14px;text-align:left;vertical-align:top}
+.spec th{background:#f5f5ef;color:#3c4137;font-weight:600}
+.spec td b{color:#2b2f27}
+
+.info-list{list-style:none;padding:0;margin:0 0 18px}
+.info-list li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid #f0efe9;font-size:14px}
+.info-list li:last-child{border-bottom:0}
+.info-list .k{flex:0 0 108px;color:#8b8f86;font-size:13px}
+.info-list .v{flex:1;color:#3f443b}
+
+.ingredients{background:#f8f8f4;border-radius:16px;padding:20px 22px;font-size:13.5px;color:#4a4f45;line-height:2}
+.ingredients strong{color:#2e6b3a}
+.caution{margin:0;padding-left:18px;font-size:13.5px;color:#555a4f}
+.caution li{margin-bottom:6px}
+
+.precaption{font-size:12px;color:#9a9e95;margin-top:10px}
+
+.embed{border-radius:16px;overflow:hidden;border:1px solid #e6e4de;background:#fff}
+.embed iframe{display:block;width:100%;border:0}
+.form-frame{height:1150px}
+.video-frame{aspect-ratio:16/9;height:auto}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#03c75a;color:#fff;font-weight:700;
+  font-size:14px;padding:12px 20px;border-radius:12px}
+.btn.ghost{background:#f4f4ee;color:#3f443b;font-weight:600;border:1px solid #e5e3dc}
+.btn:hover{filter:brightness(.97)}
+
+.product{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:start}
+.product .ph{background:#f7f6f1;border-radius:16px;overflow:hidden}
+.product .ph img{width:100%;height:300px;object-fit:cover}
+.product .badges{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.product .badge{font-size:11px;letter-spacing:.1em;color:#6d7a58;background:#eef2e4;border-radius:99px;padding:4px 10px}
+.product h3{margin:0 0 4px;font-size:19px;letter-spacing:-.02em}
+.product .en{color:#8d9188;font-size:12.5px;margin:0 0 12px;letter-spacing:.04em}
+.product ul{margin:0 0 16px;padding-left:18px;font-size:13.5px;color:#4d5248}
+.product ul li{margin-bottom:4px}
+
+footer{background:#23271f;color:#b9bdb1;font-size:12.5px;padding:28px 0 34px}
+footer .fwrap{max-width:1100px;margin:0 auto;padding:0 20px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+footer b{color:#fff;font-size:13px}
+footer a{color:#dfe3d6}
+
+@media (max-width:900px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .products img{height:340px}
+  .product{grid-template-columns:1fr}
+  .product .ph img{height:320px}
+}
+@media (max-width:680px){
+  .site-header .bar{height:52px;gap:12px;padding:0 14px}
+  .brand{font-size:13.5px}
+  .nav a{padding:15px 8px 13px;font-size:11.5px}
+  .hero{height:250px}
+  .hero h1{font-size:23px}
+  .hero .en{font-size:10.5px;letter-spacing:.18em}
+  .hero .sub{font-size:12.5px}
+  main{padding:22px 0 44px}
+  .card{border-radius:20px;padding:24px 20px}
+  .intro{padding:32px 20px}
+  .intro h2{font-size:21px}
+  .products{grid-template-columns:1fr;gap:12px}
+  .products img{height:300px}
+  .cards{grid-template-columns:1fr;gap:10px}
+  .feature-grid{grid-template-columns:1fr}
+  .form-frame{height:1250px}
+  .steps li{padding-left:40px}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html">온고롱 제주마유크림</a>
+    <nav class="nav"><a href="index.html">홈 · HOME</a><a href="how-to-use.html">사용법 · HOW TO USE</a><a href="about-mayu.html" class="active">마유 &amp; 제품 특징 · ABOUT MAYU</a><a href="survey.html">사용 만족도 조사 · USER SURVEY</a><a href="catalog.html">제품 카탈로그 · PRODUCT CATALOG</a><a href="store.html">네이버 스마트스토어 링크 · Naver Plus Store link</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="inner">
+    <p class="en">ABOUT MAYU</p>
+    <h1>마유 &amp; 제품 특징</h1>
+    
+  </div>
+</section>
+<div class="hero-accent"></div>
+
+<main>
+  <div class="wrap">
+
+    <img class="photo" src="images/about-photo.jpg" alt="자연 속 돌 위에 놓인 온고롱 제주 마유크림" loading="lazy">
+
+    <div class="card tight">
+      <p class="sec-en">제조 공정 영상 · MANUFACTURING FILM</p>
+      <ul class="vlist">
+        <li><a href="http://www.cosmobio.co.kr/theme/cosmobio/inct/video/facturing_01.mp4" target="_blank" rel="noopener">www.cosmobio.co.kr/theme/cosmobio/inct/video/facturing_01.mp4</a></li>
+        <li><a href="http://www.cosmobio.co.kr/theme/cosmobio/inct/video/facturing_02.mp4" target="_blank" rel="noopener">www.cosmobio.co.kr/theme/cosmobio/inct/video/facturing_02.mp4</a></li>
+        <li><a href="http://www.cosmobio.co.kr/theme/cosmobio/inct/video/facturing_03.mp4" target="_blank" rel="noopener">www.cosmobio.co.kr/theme/cosmobio/inct/video/facturing_03.mp4</a></li>
+        <li><a href="http://www.cosmobio.co.kr/theme/cosmobio/inct/video/facturing_04.mp4" target="_blank" rel="noopener">www.cosmobio.co.kr/theme/cosmobio/inct/video/facturing_04.mp4</a></li>
+        <li><a href="http://www.cosmobio.co.kr/theme/cosmobio/inct/video/facturing_05.mp4" target="_blank" rel="noopener">www.cosmobio.co.kr/theme/cosmobio/inct/video/facturing_05.mp4</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 class="sec">왜 마유인가?</h2>
+      <p class="sec-en">Why horse oil?</p>
+      <p class="lede">a. 온고롱은 피부에 편안하게 사용할 수 있는 원료를 선택하고, 제품의 사용감과 품질을 고려하여 마유크림을 개발했습니다.</p>
+      <p class="muted">Ongorong selects ingredients that are gentle on the skin. The horse oil cream was developed with the user's experience and product quality in mind.</p>
+      <p class="lede">b. 온고롱 마유크림에는 <strong>제주산 마유</strong>가 사용됩니다.</p>
+      <p class="muted">Ongorong Mayu Cream uses horse oil from Jeju.</p>
+      <p class="lede">c. 마유를 바탕으로 피부에 부드럽게 펴 발리는 사용감과 촉촉한 피부감을 경험할 수 있도록 제품을 구성했습니다.</p>
+      <p class="muted" style="margin-bottom:0">Based on horse oil, it glides smoothly over the skin. The product is formulated to provide a dewy skin feel.</p>
+
+      <hr class="soft">
+
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="tag">01. SELECTION</span>
+          <h3>01. 원료 선택</h3>
+          <p>온고롱은 제품에 사용되는 원료를 신중하게 선택합니다. 마유 원료의 특성을 고려하여 제품에 적용했습니다.</p>
+          <p class="en">Selection of Raw Materials: Ongorong carefully selects the ingredients used in its products. Applied to the product with consideration of the characteristics of the horse oil ingredient.</p>
+        </div>
+        <div class="feature">
+          <span class="tag">02. PROCESS</span>
+          <h3>02. 제조 공정</h3>
+          <p>원료의 특성을 고려한 제조 공정을 통해 제품을 완성합니다. 제품의 균일한 품질과 사용감을 위해 제조 과정의 관리가 중요합니다.</p>
+          <p class="en">Manufacturing Process: We complete products through manufacturing processes that take the characteristics of the raw materials into account. Managing the manufacturing process is important for product uniformity and user experience.</p>
+        </div>
+        <div class="feature">
+          <span class="tag">03. TEMPERATURE</span>
+          <h3>03. 온도 관리</h3>
+          <p>마유를 활용한 제품의 제조 과정에서 온도 관리는 중요한 요소입니다. 온고롱은 제조 과정에서 원료의 특성을 고려하여 온도를 관리합니다.</p>
+          <p class="en">Temperature Control: Temperature control is an important factor in the manufacturing process of products using horse oil. Ongorong manages temperature during the manufacturing process to account for the characteristics of the raw materials.</p>
+        </div>
+        <div class="feature">
+          <span class="tag">04. ULTRA-PRECISION</span>
+          <h3>04. 초정밀 공정</h3>
+          <p>원료의 특성과 제품의 사용감을 고려한 세심한 제조 공정을 통해 온고롱 마유크림을 완성합니다.</p>
+          <p class="en">Ultra-Precision Process: Through a meticulous manufacturing process that considers the characteristics of the raw materials and the product's feel, Complete the Ongorong Mayu Cream.</p>
+        </div>
+      </div>
+
+      <hr class="soft">
+      <p class="muted" style="margin:0">* 온고롱 마유크림은 피부의 촉촉한 사용감을 고려하여 구성된 제품입니다. 부드럽게 펴 발리고 피부에 편안하게 사용할 수 있도록 제품의 사용감을 설계했습니다.</p>
+      <p class="muted" style="margin:6px 0 0">Ongorong Jeju Horse Oil Cream is formulated with a moisturizing feel in mind. The product is designed for a smooth application and comfortable feel on the skin.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="fwrap">
+    <div><b>온고롱 제주마유크림</b> · ONGORONG JEJU MAYU CREAM</div>
+    <div>제주산 마유를 담은 프리미엄 보습 케어 · <a href="store.html">네이버 스마트스토어</a></div>
+  </div>
+</footer>
+</body>
+</html>
