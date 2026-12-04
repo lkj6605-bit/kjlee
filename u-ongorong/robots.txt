@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 온고롱 제주마유크림(u-ongorong) 사이트맵
+Sitemap: https://lkj6605-bit.github.io/kjlee/u-ongorong/sitemap.xml
